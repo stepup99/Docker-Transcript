@@ -1,0 +1,1 @@
+Hey, guys. Now, I'm really super excited to run our integration test, so let me right click this and run this. The integration test will always be slow, so just please be patient and it has to start two services. So you also ensure that you have enough CPU memory, you have your allocating to our service. Actually, that is also important. Wow. This is great. Right.
